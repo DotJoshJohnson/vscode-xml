@@ -1,3 +1,14 @@
+## ⚠️ Maintenance status: Unmaintained
+
+This project is **no longer actively maintained**.
+
+- ✅ You may fork and continue development.
+- ❌ I’m not accepting issues or pull requests.
+- 🔁 Suggested alternatives: <link to replacement or fork>
+- 🕒 Last maintained: Jul 18, 2020
+
+---
+
 # XML Tools for Visual Studio Code
 [![Visual Studio Marketplace](https://img.shields.io/vscode-marketplace/v/DotJoshJohnson.xml.svg?style=for-the-badge)](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 [![Visual Studio Marketplace](https://img.shields.io/vscode-marketplace/r/DotJoshJohnson.xml.svg?style=for-the-badge)](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)  
